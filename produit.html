@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ducati Panigale V4 - Détails techniques, vidéo sur circuit et essai.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Teko:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Ducati Panigale V4 | Apex Moto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#contenu-principal" class="skip-link">Passer au contenu principal</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">APEX <span class="accent">MOTO</span></a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="produit.html" class="active" aria-current="page">Le Produit</a></li>
+                    <li><a href="contact.html" class="btn-primary">Essai</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu-principal">
+        <section class="product-section">
+            <div class="container product-hero">
+                
+                <div class="carousel-container" aria-label="Galerie photos Ducati V4">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="asset/V4S.jpg" alt="Ducati Panigale V4 rouge de profil">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="asset/cockpit.jpg" alt="Vue du cockpit et du tableau de bord">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="asset/ingenierie.jpg" alt="Détail du moteur V4 Desmosedici">
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" aria-label="Image précédente"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-btn pause" aria-label="Pause"><i class="fas fa-pause"></i></button>
+                        <button class="carousel-btn next" aria-label="Image suivante"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h1>L'Expérience Circuit</h1>
+                    <p class="price">Adrénaline Pure</p>
+                    <p>Plongez au cœur de l'action. Maîtrisez les trajectoires et ressentez la puissance brute des meilleures superbikes du monde dans leur environnement naturel.</p>
+    
+                    <figure role="group" aria-label="Vidéo de démonstration sur circuit">
+                        <video class="video-accessible" controls poster="asset/poster.png" preload="metadata">
+                        <source src="asset/video.mp4" type="video/mp4">
+                        <track src="subtitles.vtt" kind="subtitles" srclang="fr" label="Français" default>
+            
+                        <p>Votre navigateur ne supporte pas la vidéo HTML5. 
+                            <a href="asset/video.mp4">Télécharger la vidéo</a> au lieu de la regarder.
+                        </p>
+                        </video>
+                        <figcaption class="caption">
+                        Démonstration : Session de roulage intense, enchaînement de virages et accélération sur piste.
+                        </figcaption>
+                    </figure>
+
+                    <a href="contact.html" class="btn-submit">Réserver une session</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="produit.html">Page Produit</a></li>
+                <li><a href="produit.html#definitions">Lexique Technique</a></li>
+            </ul>
+            <p class="copyright">&copy; 2025 Apex Moto. Site conforme WCAG 2.1.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

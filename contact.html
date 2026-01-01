@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulaire de contact Apex Moto. Réservez votre essai.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Teko:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Contact | Apex Moto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <a href="#contenu-principal" class="skip-link">Passer au contenu principal</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">APEX <span class="accent">MOTO</span></a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="produit.html">Le Produit</a></li>
+                    <li><a href="contact.html" class="btn-primary active" aria-current="page">Essai</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu-principal">
+        <section class="contact-section">
+            <div class="container contact-wrapper">
+                <div class="contact-text">
+                    <h1>Votre Essai Privé</h1>
+                    <p>Remplissez ce formulaire pour configurer votre expérience.</p>
+                </div>
+                
+                <form id="form-contact" action="#" method="POST" novalidate>
+                    <fieldset>
+                        <legend>Vos Coordonnées</legend>
+                        <div class="form-row">
+                            <div class="form-group half">
+                                <label for="prenom">Prénom <span class="required">*</span></label>
+                                <input type="text" id="prenom" name="prenom" autocomplete="given-name" required aria-required="true" placeholder="Ex: Thomas" aria-describedby="err-prenom">
+                                <span id="err-prenom" class="error-message" role="alert"></span>
+                            </div>
+                            <div class="form-group half">
+                                <label for="nom">Nom <span class="required">*</span></label>
+                                <input type="text" id="nom" name="nom" autocomplete="family-name" required aria-required="true" placeholder="Ex: Dupont" aria-describedby="err-nom">
+                                <span id="err-nom" class="error-message" role="alert"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="naissance">Date de naissance <span class="required">*</span></label>
+                            <input type="date" id="naissance" name="naissance" required aria-required="true" aria-describedby="err-naissance">
+                            <span id="err-naissance" class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" placeholder="exemple@email.com" aria-describedby="err-email">
+                            <span id="err-email" class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tel">Téléphone <span class="required">*</span></label>
+                            <input type="tel" id="tel" name="tel" autocomplete="tel" required aria-required="true" placeholder="06 12 34 56 78" aria-describedby="err-tel">
+                            <span id="err-tel" class="error-message" role="alert"></span>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Votre Demande</legend>
+                        <div class="form-group">
+                            <p id="horaire-label" style="margin-bottom:0.5rem; font-weight:500; color:#a0a0a0; font-size:0.9rem;">Créneau préféré <span class="required">*</span></p>
+                            <div class="radio-group" role="radiogroup" aria-labelledby="horaire-label">
+                                <div class="radio-item">
+                                    <input type="radio" id="matin" name="horaire" value="matin">
+                                    <label for="matin">Matin</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="midi" name="horaire" value="midi">
+                                    <label for="midi">Midi</label>
+                                </div>
+                                <div class="radio-item">
+                                    <input type="radio" id="soir" name="horaire" value="soir">
+                                    <label for="soir">Soir</label>
+                                </div>
+                            </div>
+                            <span id="err-horaire" class="error-message" role="alert"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message (Optionnel)</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn-submit">Envoyer la demande</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal-confirmation" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title" tabindex="-1">
+        <div class="modal-content" role="document">
+            <h2 id="modal-title" tabindex="0">Envoyé !</h2>
+            <p>Votre demande a bien été reçue. Nos experts vous recontacteront.</p>
+            <button id="close-modal" class="btn-primary">Fermer</button>
+        </div>
+        <div class="modal-overlay" tabindex="-1"></div>
+    </div>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="produit.html">Page Produit</a></li>
+                <li><a href="produit.html#definitions">Lexique Technique</a></li>
+            </ul>
+            <p class="copyright">&copy; 2025 Apex Moto. Site conforme WCAG 2.1.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

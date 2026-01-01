@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Collection Apex Moto : BMW, Yamaha, Kawasaki, Ducati.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Teko:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Apex Moto | Collection</title>
+</head>
+<body>
+    <a href="#contenu-principal" class="skip-link">Passer au contenu principal</a>
+
+    <header role="banner">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">APEX <span class="accent">MOTO</span></a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="collection.html" class="active" aria-current="page">Collection</a></li>
+                    <li><a href="produit.html">Le Produit</a></li>
+                    <li><a href="contact.html" class="btn-primary">Essai</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenu-principal">
+        <section class="collection-section">
+            <div class="container fluid-container">
+                <div class="section-header">
+                    <h1>Notre Collection <span lang="en">Superbike</span></h1>
+                    <p>Découvrez nos modèles exclusifs.</p>
+                </div>
+
+                <div class="options-container">
+                    <div class="option active" style="--bg-url: url('asset/S1000RR.jpg');" tabindex="0" role="button" aria-expanded="true" aria-label="BMW S1000RR">
+                        <div class="shadow"></div>
+                        <div class="label">
+                            <div class="icon"><i class="fas fa-bolt"></i></div>
+                            <div class="info">
+                                <div class="main">BMW S1000RR</div>
+                                <div class="sub">Précision allemande.</div>
+                                <a href="contact.html" class="btn-text">Configurer</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="option" style="--bg-url: url('asset/R1M.jpg');" tabindex="0" role="button" aria-expanded="false" aria-label="Yamaha R1M">
+                        <div class="shadow"></div>
+                        <div class="label">
+                            <div class="icon"><span>02</span></div>
+                            <div class="info">
+                                <div class="main">Yamaha R1M</div>
+                                <div class="sub">Technologie <span lang="en">Crossplane</span>.</div>
+                                <a href="contact.html" class="btn-text">Configurer</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="option" style="--bg-url: url('asset/H2R.jpg');" tabindex="0" role="button" aria-expanded="false" aria-label="Kawasaki H2R">
+                        <div class="shadow"></div>
+                        <div class="label">
+                            <div class="icon"><span>03</span></div>
+                            <div class="info">
+                                <div class="main">Kawasaki H2R</div>
+                                <div class="sub"><span lang="en">Supercharged</span> 310ch.</div>
+                                <a href="contact.html" class="btn-text">Configurer</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="produit.html">Page Produit</a></li>
+                <li><a href="produit.html#definitions">Lexique Technique</a></li>
+            </ul>
+            <p class="copyright">&copy; 2025 Apex Moto. Site conforme WCAG 2.1.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
